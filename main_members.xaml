@@ -1,0 +1,26 @@
+<local:MyCard Title="服务器主要人员" Margin="0,0,0,15" IsSwapped="False">
+    <StackPanel Margin="25,40,23,15">
+        <local:MyHint Margin="0,8,0,2" Theme="Yellow"
+                    Text="核心成员组"/>
+        <local:MyImage Height="70" Width="70" HorizontalAlignment="Left" Margin="0,0,0,4"
+            Source="https://gitee.com/BZJIANSHAO/AuroraGalaxy.PCL.Homepage.StorageWarehouse/raw/master/jiangli.jpg" />
+        <TextBlock HorizontalAlignment="Left" TextWrapping="Wrap" Text="将离，工作室创办人之一，核心开发组成员及服务器副策划，以丰富的经验持续保证服务器运行超27个月。"/>
+        <local:MyImage Height="70" Width="70" HorizontalAlignment="Left" Margin="0,0,0,4"
+            Source="https://gitee.com/BZJIANSHAO/AuroraGalaxy.PCL.Homepage.StorageWarehouse/raw/master/brief.jpg" />
+        <TextBlock HorizontalAlignment="Left" TextWrapping="Wrap" Text="Brief，工作室创办人之一，核心开发组成员及美术、宣传组主要成员，画画、设计、动画样样精通。"/>
+        <local:MyHint Margin="0,8,0,2" Theme="Yellow"
+                    Text="共创成员组"/>
+        <local:MyImage Height="70" Width="70" HorizontalAlignment="Left" Margin="0,0,0,4"
+            Source="https://gitee.com/BZJIANSHAO/AuroraGalaxy.PCL.Homepage.StorageWarehouse/raw/master/xiaonala.jpg" />
+        <TextBlock HorizontalAlignment="Left" TextWrapping="Wrap" Text="---待补充---"/>
+        <local:MyImage Height="70" Width="70" HorizontalAlignment="Left" Margin="0,0,0,4"
+            Source="https://gitee.com/BZJIANSHAO/AuroraGalaxy.PCL.Homepage.StorageWarehouse/raw/master/kell.jpg" />
+        <TextBlock HorizontalAlignment="Left" TextWrapping="Wrap" Text="---待补充---"/>
+        <local:MyImage Height="70" Width="70" HorizontalAlignment="Left" Margin="0,0,0,4"
+            Source="https://gitee.com/BZJIANSHAO/AuroraGalaxy.PCL.Homepage.StorageWarehouse/raw/master/yuanmengxun.jpg" />
+        <TextBlock HorizontalAlignment="Left" TextWrapping="Wrap" Text="---待补充---"/>
+        <local:MyImage Height="70" Width="70" HorizontalAlignment="Left" Margin="0,0,0,4"
+            Source="https://gitee.com/BZJIANSHAO/AuroraGalaxy.PCL.Homepage.StorageWarehouse/raw/master/jianshao.jpg" />
+        <TextBlock HorizontalAlignment="Left" TextWrapping="Wrap" Text="无用のOKIL，服务器的御用变橙师、AG-PCL第一管理人，OKIL。"/>
+    </StackPanel>
+</local:MyCard>
