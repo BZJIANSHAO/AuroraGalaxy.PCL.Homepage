@@ -28,9 +28,9 @@
         <local:MyHint Margin="0,8,0,2" Theme="Blue"
                 Text="1.同步了服务器公告。"/>
         <local:MyHint Margin="0,8,0,2" Theme="Blue"
-                Text="2.重写了很多按钮与触发"/>
+                Text="2.再次重写了很多按钮与触发"/>
         <local:MyHint Margin="0,8,0,2" Theme="Blue"
-                Text="3.菜单超级回归，快去找找吧！"/>
+                Text="3.OtherPages功能实现"/>
     <Grid Grid.Column="1">
         <Line X1="100" Y1="0" Stroke="{DynamicResource ColorBrush3}" Stretch="Fill"
             StrokeThickness="2" Grid.Row="1" />
