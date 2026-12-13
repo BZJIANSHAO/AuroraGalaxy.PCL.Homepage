@@ -89,11 +89,12 @@
                 <TextBlock Text="无用のOKIL" FontSize="16" FontWeight="Bold" Margin="0,0,0,4" />
                 <TextBlock TextWrapping="Wrap" Opacity="0.85" LineHeight="22"
                            Text="服务器的御用变橙师、AG-PCL 第一管理人，OKIL。" />
-                <local:MyTextButton Margin="0,0,16,0" Height="92" MinWidth="100"
-                Text="." EventType="弹出窗口"
-                EventData="我去，视力这么好？！2/3"/>
             </StackPanel>
         </Grid>
 
     </StackPanel>
 </local:MyCard>
+
+<local:MyTextButton Margin="0,0,16,0" Height="92" MinWidth="100"
+                Text="." EventType="弹出窗口"
+                EventData="我靠|我去，视力这么好？！2/3"/>
