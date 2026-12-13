@@ -139,7 +139,7 @@
             <TextBlock TextWrapping="Wrap" LineHeight="24" Opacity="0.85">
                 Code by 不贱剑少<LineBreak />
                 特别鸣谢：将离<LineBreak />
-                版本号：Future 1.6 Plus<LineBreak />
+                版本号：Future 1.7<LineBreak />
                 本主页采用 AGPL-3.0 协议，使用代码时请自觉遵守仓库中的协议和免责声明。
             </TextBlock>
         </StackPanel>
@@ -157,4 +157,20 @@
     </Grid>
     <local:MyImage Height="50" HorizontalAlignment="Center" Margin="0,0,0,10"
         Source="https://gitee.com/BZJIANSHAO/AuroraGalaxy.PCL.Homepage.StorageWarehouse/raw/master/ServerLogo.png" />
+</local:MyCard>
+
+
+<local:MyCard Title="作者留下的注释" Margin="0,0,0,15">
+    <Grid Margin="25,40,23,18">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="Auto" />
+        </Grid.ColumnDefinitions>
+        <StackPanel Grid.Column="0" Margin="0,0,16,0">
+            <TextBlock TextWrapping="Wrap" Text="那啥，额，文件仓库只在Gitee上建立了，Github没有，但是，OtherPages呢，因为Gitee的风控，PCL会下载到乱码，所以连接是指向Github的，请见谅。"/>
+            <local:MyTextButton Margin="0,0,16,0" Height="92" MinWidth="100"
+                Text=" " EventType="打开网页"
+                EventData="https://www.bilibili.com/video/BV1NbYszjEBQ/?t=6"/>
+        </StackPanel>
+    </Grid>
 </local:MyCard>
