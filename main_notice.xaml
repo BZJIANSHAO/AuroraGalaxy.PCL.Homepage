@@ -50,7 +50,7 @@
             <local:MyButton Grid.Column="0" Margin="0,0,4,0" Height="35" ColorType="Highlight" Padding="13,0,13,0"
                 Text="本 AG-PCL 官网" EventType="打开网页" EventData="https://homepage.ags-cf.ccwu.cc" />
             <local:MyButton Grid.Column="1" Margin="4,0,0,0" Height="35" Padding="13,0,13,0"
-                Text="关闭" EventType="刷新页面" />
+                Text="关闭" EventType="弹出窗口" EventData="彩蛋！|恭喜你找到了彩蛋1！1/3（关闭页面点左上角小箭头就可以喽）" />
         </Grid>
 
     </StackPanel>
