@@ -1,0 +1,57 @@
+<local:MyCard Title="新人必读总公告" Margin="0,0,0,15" CanSwap="True" IsSwapped="False">
+    <StackPanel Margin="25,40,23,15">
+
+        <TextBlock Text="服务器版本与 IP" FontSize="15" FontWeight="Bold" Margin="0,0,0,6" />
+        <local:MyHint Margin="0,4,0,2" Theme="Blue" Text="支持版本：1.7 ~ 26.3" />
+        <local:MyHint Margin="0,4,0,2" Theme="Blue" Text="推荐版本：Java 1.21.11 与 Bedrock 26.40 ~ 26.62" />
+        <local:MyHint Margin="0,4,0,2" Theme="Blue" Text="Java 版 IP：agmc.top" />
+        <local:MyHint Margin="0,4,0,2" Theme="Blue" Text="Bedrock 版 IP：be.agmc.top:19132" />
+
+        <local:MyListItem Margin="-5,8,-5,12"
+            Logo="pack://application:,,,/images/Blocks/Grass.png"
+            EventType="启动游戏" EventData="1.21.11|agmc.top" Type="Clickable"
+            Title="现在上号！"
+            Info="注意：本选项仅启动 Java 原版 1.21.11 版本的实例，打开游戏后自动加入服务器。" />
+
+        <Border Height="1" Background="{DynamicResource ColorBrush3}" Margin="0,2,0,14" Opacity="0.4" />
+
+        <TextBlock Text="交流群与网站" FontSize="15" FontWeight="Bold" Margin="0,0,0,6" />
+        <local:MyHint Margin="0,4,0,2" Theme="Blue" Text="服务器官网：https://www.agmc.top" />
+        <local:MyHint Margin="0,4,0,2" Theme="Blue" Text="服务器官方 Wiki：https://wiki.agmc.top" />
+        <local:MyHint Margin="0,4,0,2" Theme="Blue" Text="服务器官方 QQ 群：563584770" />
+        <local:MyHint Margin="0,4,0,2" Theme="Yellow" Text="社区 Wiki：https://wiki.ags-cf.ccwu.cc" />
+        <local:MyHint Margin="0,4,0,2" Theme="Yellow" Text="本 AG-PCL 官网：https://homepage.ags-cf.ccwu.cc" />
+
+        <Grid Margin="0,10,0,0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+            <local:MyButton Grid.Column="0" Margin="0,0,4,0" Height="35" ColorType="Highlight" Padding="13,0,13,0"
+                Text="服务器官网" EventType="打开网页" EventData="https://www.agmc.top" />
+            <local:MyButton Grid.Column="1" Margin="4,0,0,0" Height="35" ColorType="Highlight" Padding="13,0,13,0"
+                Text="服务器官方 Wiki" EventType="打开网页" EventData="https://wiki.agmc.top" />
+        </Grid>
+        <Grid Margin="0,6,0,0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+            <local:MyButton Grid.Column="0" Margin="0,0,4,0" Height="35" ColorType="Highlight" Padding="13,0,13,0"
+                Text="服务器官方 QQ 群" EventType="打开网页" EventData="https://qm.qq.com/q/Fzrx6hksgY" />
+            <local:MyButton Grid.Column="1" Margin="4,0,0,0" Height="35" ColorType="Highlight" Padding="13,0,13,0"
+                Text="社区 Wiki" EventType="打开网页" EventData="https://wiki.ags-cf.ccwu.cc" />
+        </Grid>
+        <Grid Margin="0,6,0,0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+            <local:MyButton Grid.Column="0" Margin="0,0,4,0" Height="35" ColorType="Highlight" Padding="13,0,13,0"
+                Text="本 AG-PCL 官网" EventType="打开网页" EventData="https://homepage.ags-cf.ccwu.cc" />
+            <local:MyButton Grid.Column="1" Margin="4,0,0,0" Height="35" Padding="13,0,13,0"
+                Text="关闭" EventType="刷新页面" />
+        </Grid>
+
+    </StackPanel>
+</local:MyCard>
